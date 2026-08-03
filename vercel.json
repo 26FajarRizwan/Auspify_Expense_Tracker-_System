@@ -1,12 +1,10 @@
 {
     "services": {
         "frontend": {
-            "path": "frontend",
-            "framework": "nextjs"
+            "rootDirectory": "frontend"
         },
         "backend": {
-            "path": "backend",
-            "framework": "fastapi"
+            "rootDirectory": "backend"
         }
     }
 }
