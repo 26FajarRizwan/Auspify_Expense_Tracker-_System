@@ -1,22 +1,12 @@
 {
-    "builds": [
-        {
-            "src": "backend/main.py",
-            "use": "@vercel/python"
+    "services": {
+        "frontend": {
+            "path": "frontend",
+            "framework": "nextjs"
         },
-        {
-            "src": "frontend/package.json",
-            "use": "@vercel/next"
+        "backend": {
+            "path": "backend",
+            "framework": "fastapi"
         }
-    ],
-    "routes": [
-        {
-            "src": "/api/(.*)",
-            "dest": "backend/main.py"
-        },
-        {
-            "src": "/(.*)",
-            "dest": "frontend/$1"
-        }
-    ]
+    }
 }
